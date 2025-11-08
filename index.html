@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Year Party Pass 2025 🎉</title>
+<style>
+    body {
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(135deg, #000428, #004e92);
+        color: white;
+        text-align: center;
+        padding: 50px;
+    }
+    .container {
+        max-width: 400px;
+        margin: auto;
+        background: rgba(255, 255, 255, 0.1);
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+    }
+    input {
+        width: 80%;
+        padding: 10px;
+        margin: 10px;
+        border: none;
+        border-radius: 10px;
+        font-size: 1em;
+    }
+    button {
+        background: #ffcc00;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 10px;
+        font-size: 1em;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    button:hover {
+        background: #ffd633;
+    }
+    .pass {
+        display: none;
+        background: rgba(0, 0, 0, 0.6);
+        padding: 20px;
+        border-radius: 15px;
+        margin-top: 30px;
+        border: 2px solid #ffcc00;
+    }
+    .pass h2 {
+        color: #ffcc00;
+    }
+    .admin {
+        font-size: 0.9em;
+        margin-top: 10px;
+        color: #aaa;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🎆 New Year Party 2025 Pass 🎆</h1>
+    <p>Enter your details to get your exclusive pass!</p>
+    <input type="text" id="name" placeholder="Enter your name" required>
+    <input type="number" id="count" placeholder="Number of People" required>
+    <input type="text" id="admin" placeholder="Admin Name" required>
+    <button onclick="generatePass()">Generate Pass</button>
+
+    <div class="pass" id="pass">
+        <h2>🎉 New Year Bash 2025 🎉</h2>
+        <p><b>Name:</b> <span id="passName"></span></p>
+        <p><b>No. of People:</b> <span id="passCount"></span></p>
+        <p><b>Date:</b> 31st December 2025</p>
+        <p><b>Venue:</b> Skyline Lounge, City Center</p>
+        <div class="admin">Approved by Admin: <span id="passAdmin"></span></div>
+        <p style="margin-top:15px;">✨ Enjoy the night of celebration and joy! ✨</p>
+    </div>
+</div>
+
+<script>
+function generatePass() {
+    const name = document.getElementById("name").value;
+    const count = document.getElementById("count").value;
+    const admin = document.getElementById("admin").value;
+
+    if(name === "" || count === "" || admin === "") {
+        alert("Please fill all details!");
+        return;
+    }
+
+    document.getElementById("passName").textContent = name;
+    document.getElementById("passCount").textContent = count;
+    document.getElementById("passAdmin").textContent = admin;
+
+    document.getElementById("pass").style.display = "block";
+}
+</script>
+
+</body>
+</html>
